@@ -121,6 +121,13 @@
       "image": "webshopmedia/070DB551-2F20-41BC-AD92-366882D1C7A5.PNG"
     },
     {
+      "name": "SmartGrepp gripehylse",
+      "category": "utstyr",
+      "desc": "Gripehylse i naturgummi for stødigere grep, bedre komfort og mer hygienisk kontaktflate. Finnes i rød, blå og svart.",
+      "price": "249 kr",
+      "image": "webshopmedia/A4CC1255-FC08-44F4-8CC1-112D63346DF1.PNG"
+    },
+    {
       "name": "Iron Gym Elite Speed Rope",
       "category": "utstyr",
       "desc": "Hoppetau til oppvarming, raske intervaller og fotarbeid.",
@@ -140,13 +147,6 @@
       "desc": "Svarte løftestropper med neoprenpolstring. ",
       "price": "200",
       "image": "webshopmedia/651b8640-d2b5-427d-b3b2-f4b760bf92f5-2.jpg"
-    },
-    {
-      "name": "SmartGrepp gripehylse",
-      "category": "utstyr",
-      "desc": "Gripehylse i naturgummi for stødigere grep, bedre komfort og mer hygienisk kontaktflate. Finnes i rød, blå og svart.",
-      "price": "249 kr",
-      "image": "webshopmedia/A4CC1255-FC08-44F4-8CC1-112D63346DF1.PNG"
     },
     {
       "name": "Star Gear Heavy Lifting Straps",
@@ -214,13 +214,6 @@
       ]
     },
     {
-      "name": "Star Gear Speed Rope",
-      "category": "utstyr",
-      "desc": "Lett og raskt hoppetau for kondisjonstrening, oppvarming og intervaller. Passer alle nivåer.",
-      "price": "149 kr",
-      "image": "webshopmedia/81DB1DB0-3407-4E99-8D0A-5F3CFD8D1FA8.PNG"
-    },
-    {
       "name": "Smartshake Lite – 600 ml",
       "category": "utstyr",
       "desc": "Enkel og praktisk shaker perfekt til proteinshakes. Lekkasjesikker og tåler daglig bruk. Finnes i flere farger. ",
@@ -233,6 +226,13 @@
       "desc": "Praktisk shaker med tett lokk og miksenett. Perfekt til protein, kreatin eller pre-workout.",
       "price": "79 kr",
       "image": "webshopmedia/5666C973-4812-4956-B79F-E516FDD8F01B.PNG"
+    },
+    {
+      "name": "Better Bodies Leather Lifting Straps",
+      "category": "utstyr",
+      "desc": "Løftestropper i skinn. Velg mellom lys grå og svart.",
+      "price": "300",
+      "image": "webshopmedia/3dcc2395-c2c0-4148-8ca4-964ca4ce2487-2.jpg"
     }
   ]
 }
