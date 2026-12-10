@@ -21,6 +21,29 @@
       ]
     },
     {
+      "name": "KBG Fitness Club T-skjorte – Original",
+      "category": "merch",
+      "desc": "Komfortabel trenings-T-skjorte med sporty snitt og lett materiale. KBG-logo på ryggen.",
+      "price": "250 kr",
+      "image": "webshopmedia/B643A5A4-1E07-481C-AF1F-C4350ECD61FA.PNG"
+    },
+    {
+      "name": "KBG Fitness Club Hettejakke – Limited Drop",
+      "category": "merch",
+      "desc": "Myk og slitesterk hettejakke med KBG-logo. Unisex, farge svart, størrelser S–XXL. Begrenset antall.",
+      "price": "399 kr",
+      "originalPrice": "599 kr",
+      "badge": "Salg",
+      "image": "webshopmedia/DFA082D8-0859-4CD6-AAC9-A0DC88DD0397.PNG"
+    },
+    {
+      "name": "KBG Fitness Club Treningshåndkle",
+      "category": "merch",
+      "desc": "Mykt og praktisk håndkle med KBG-logo. Perfekt til treningsapparater og benker.",
+      "price": "80 kr",
+      "image": "webshopmedia/F513B941-E51A-42AF-B753-7FE569030C72.PNG"
+    },
+    {
       "name": "Protein Concentrate Star Nutrition Whey-80",
       "category": "kosttilskudd",
       "desc": "Proteinpulver av myseproteinkonsentrat. Bland med vann eller melk til en proteinshake. Vi har flere smaker, og utvalget varierer gjennom året.",
@@ -53,7 +76,7 @@
       "category": "kosttilskudd",
       "desc": "Høykvalitets kollagen for ledd, hud, hår og bindevev. Finnes i smakene Neutral og Lemonade.",
       "price": "220 kr",
-      "image": "webshopmedia/4fc8a5b5-e1f3-4cc3-9193-ebff2dcc7d25.png"
+      "image": "webshopmedia/bd5289fc-fd6e-44b2-bc83-f2ebd743cb19.png"
     },
     {
       "name": "Ultimate Electrolytes – Star Nutrition",
@@ -96,29 +119,6 @@
       "desc": "Frisk isotonisk sportsdrikk med elektrolytter. Perfekt før, under og etter trening.",
       "price": "40 kr",
       "image": "webshopmedia/070DB551-2F20-41BC-AD92-366882D1C7A5.PNG"
-    },
-    {
-      "name": "KBG Fitness Club Hettejakke – Limited Drop",
-      "category": "merch",
-      "desc": "Myk og slitesterk hettejakke med KBG-logo. Unisex, farge svart, størrelser S–XXL. Begrenset antall.",
-      "price": "399 kr",
-      "originalPrice": "599 kr",
-      "badge": "Salg",
-      "image": "webshopmedia/DFA082D8-0859-4CD6-AAC9-A0DC88DD0397.PNG"
-    },
-    {
-      "name": "KBG Fitness Club T-skjorte – Original",
-      "category": "merch",
-      "desc": "Komfortabel trenings-T-skjorte med sporty snitt og lett materiale. KBG-logo på ryggen.",
-      "price": "250 kr",
-      "image": "webshopmedia/B643A5A4-1E07-481C-AF1F-C4350ECD61FA.PNG"
-    },
-    {
-      "name": "KBG Fitness Club Treningshåndkle",
-      "category": "merch",
-      "desc": "Mykt og praktisk håndkle med KBG-logo. Perfekt til treningsapparater og benker.",
-      "price": "80 kr",
-      "image": "webshopmedia/F513B941-E51A-42AF-B753-7FE569030C72.PNG"
     },
     {
       "name": "Iron Gym Wire Rope",
