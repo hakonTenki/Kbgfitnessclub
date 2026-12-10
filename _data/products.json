@@ -128,6 +128,13 @@
       "image": "webshopmedia/A4CC1255-FC08-44F4-8CC1-112D63346DF1.PNG"
     },
     {
+      "name": "C.P. Sports håndleddsbind - 30 sm",
+      "category": "utstyr",
+      "desc": "Elastiske håndleddsbind med tommelløkke og borrelås. ",
+      "price": "130",
+      "image": "webshopmedia/866e5cc3-24ee-4e4f-88ef-b6b3594c6f2b.jpg"
+    },
+    {
       "name": "Iron Gym Elite Speed Rope",
       "category": "utstyr",
       "desc": "Hoppetau til oppvarming, raske intervaller og fotarbeid.",
@@ -156,29 +163,11 @@
       "image": "webshopmedia/99066979-1a77-48d3-a09a-fcfd4e72ba7e.png"
     },
     {
-      "name": "Star Gear Fitness Band",
+      "name": "Better Bodies Leather Lifting Straps",
       "category": "utstyr",
-      "desc": "Slitesterke treningsstrikker for styrke, oppvarming, mobilitet og rehabilitering. 7 varianter med ulik motstand.",
-      "price": "129–199 kr",
-      "image": "webshopmedia/d6575b02-5a03-4a22-9c74-7284f30c5326.png",
-      "durations": [
-        {
-          "label": "Rød",
-          "price": "80"
-        },
-        {
-          "label": "Svart",
-          "price": "125"
-        },
-        {
-          "label": "Lilla",
-          "price": "175"
-        },
-        {
-          "label": "3.pakning - en av hver farge",
-          "price": "325"
-        }
-      ]
+      "desc": "Løftestropper i skinn. Velg mellom lys grå og svart.",
+      "price": "300",
+      "image": "webshopmedia/3dcc2395-c2c0-4148-8ca4-964ca4ce2487-2.jpg"
     },
     {
       "name": "Star Gear Miniband",
@@ -214,6 +203,31 @@
       ]
     },
     {
+      "name": "Star Gear Fitness Band",
+      "category": "utstyr",
+      "desc": "Slitesterke treningsstrikker for styrke, oppvarming, mobilitet og rehabilitering. 7 varianter med ulik motstand.",
+      "price": "129–199 kr",
+      "image": "webshopmedia/d6575b02-5a03-4a22-9c74-7284f30c5326.png",
+      "durations": [
+        {
+          "label": "Rød",
+          "price": "80"
+        },
+        {
+          "label": "Svart",
+          "price": "125"
+        },
+        {
+          "label": "Lilla",
+          "price": "175"
+        },
+        {
+          "label": "3.pakning - en av hver farge",
+          "price": "325"
+        }
+      ]
+    },
+    {
       "name": "Smartshake Lite – 600 ml",
       "category": "utstyr",
       "desc": "Enkel og praktisk shaker perfekt til proteinshakes. Lekkasjesikker og tåler daglig bruk. Finnes i flere farger. ",
@@ -226,13 +240,6 @@
       "desc": "Praktisk shaker med tett lokk og miksenett. Perfekt til protein, kreatin eller pre-workout.",
       "price": "79 kr",
       "image": "webshopmedia/5666C973-4812-4956-B79F-E516FDD8F01B.PNG"
-    },
-    {
-      "name": "Better Bodies Leather Lifting Straps",
-      "category": "utstyr",
-      "desc": "Løftestropper i skinn. Velg mellom lys grå og svart.",
-      "price": "300",
-      "image": "webshopmedia/3dcc2395-c2c0-4148-8ca4-964ca4ce2487-2.jpg"
     }
   ]
 }
