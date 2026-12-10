@@ -160,7 +160,25 @@
       "category": "utstyr",
       "desc": "Slitesterke treningsstrikker for styrke, oppvarming, mobilitet og rehabilitering. 7 varianter med ulik motstand.",
       "price": "129–199 kr",
-      "image": "webshopmedia/IMG_5422.jpg"
+      "image": "webshopmedia/d6575b02-5a03-4a22-9c74-7284f30c5326.png",
+      "durations": [
+        {
+          "label": "Rød",
+          "price": "80"
+        },
+        {
+          "label": "Svart",
+          "price": "125"
+        },
+        {
+          "label": "Lilla",
+          "price": "175"
+        },
+        {
+          "label": "3.pakning - en av hver farge",
+          "price": "325"
+        }
+      ]
     },
     {
       "name": "Star Gear Lifting Straps",
