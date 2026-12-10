@@ -13,23 +13,32 @@
       "desc": "Gi bort et fullt treningsmedlemskap. Velg varighet. Gyldig i 12 mnd fra utstedelse.",
       "image": "webshopmedia/C104A60F-FA85-4867-8450-13717858B98E.PNG",
       "durations": [
-        {"label": "3 mnd", "price": "1 000 kr"},
-        {"label": "6 mnd", "price": "1 800 kr"},
-        {"label": "9 mnd", "price": "2 800 kr"}
+        {
+          "label": "3 mnd",
+          "price": "1 000 kr"
+        },
+        {
+          "label": "6 mnd",
+          "price": "1 800 kr"
+        },
+        {
+          "label": "9 mnd",
+          "price": "2 800 kr"
+        }
       ]
     },
     {
       "name": "Isotonisk Sportsdrikk 500 ml – Blue Ice",
       "category": "kosttilskudd",
       "desc": "Frisk isotonisk sportsdrikk med elektrolytter. Perfekt før, under og etter trening.",
-      "price": "30 kr",
+      "price": "40 kr",
       "image": "webshopmedia/070DB551-2F20-41BC-AD92-366882D1C7A5.PNG"
     },
     {
       "name": "Kreatin Monohydrat 500 g",
       "category": "kosttilskudd",
       "desc": "100 % mikronisert kreatin fra Star Nutrition. Vegansk, kan brukes året rundt. Forbedrer styrke og utholdenhet.",
-      "price": "200 kr",
+      "price": "220 kr",
       "image": "webshopmedia/SET609-2_Star_Nutrition_2_Creatine_Monohydrate_500g.webp"
     },
     {
@@ -37,14 +46,14 @@
       "category": "kosttilskudd",
       "desc": "Avansert magnesium utviklet for å støtte hjernen. Bidrar til bedre søvnkvalitet, fokus og redusert stress.",
       "price": "329 kr",
-      "image": "webshopmedia/4F573984-8564-4EA9-AE92-1FD8DB85EDA6.PNG"
+      "image": "webshopmedia/c43a451e-fd89-4718-b5aa-980b2ef00685.jpg"
     },
     {
       "name": "Protein Concentrate Star Nutrition Whey-80",
       "category": "kosttilskudd",
       "desc": "Nord-Europas mest solgte protein. 25-28 g protein per porsjon. Forbedrer muskelvekst og restitusjon.",
       "price": "399 kr",
-      "image": "webshopmedia/39C22B96-C001-4A31-B9AF-A148B60DE347.PNG"
+      "image": "webshopmedia/665bc752-530b-4676-ad09-83176e410f35.png"
     },
     {
       "name": "Star Nutrition Ultimate Collagen Powder 400 g",
