@@ -149,11 +149,11 @@
       "image": "webshopmedia/A4CC1255-FC08-44F4-8CC1-112D63346DF1.PNG"
     },
     {
-      "name": "Smartshake Lite – 600 ml",
+      "name": "Star Gear Heavy Lifting Straps",
       "category": "utstyr",
-      "desc": "Enkel og praktisk shaker perfekt til proteinshakes. Lekkasjesikker og tåler daglig bruk. Finnes i flere farger. ",
-      "price": "129 kr",
-      "image": "webshopmedia/ad0a1bb9-4cf9-4bc5-9694-1ab18c3ca73e.jpg"
+      "desc": "Svarte løftestroper som gir ekstra grep markløft, roing og andre trekkøvelser. ",
+      "price": "199 kr",
+      "image": "webshopmedia/99066979-1a77-48d3-a09a-fcfd4e72ba7e.png"
     },
     {
       "name": "Star Gear Fitness Band",
@@ -181,18 +181,37 @@
       ]
     },
     {
-      "name": "Star Gear Lifting Straps",
-      "category": "utstyr",
-      "desc": "Solide treningsremmer for bedre grep i markløft, roing og tunge ryggøvelser.",
-      "price": "199 kr",
-      "image": "webshopmedia/D0DA9D73-75FE-48CF-A6D8-3B7AC3562D9A.PNG"
-    },
-    {
       "name": "Star Gear Mini Bands – Treningsstrikk",
       "category": "utstyr",
       "desc": "Effektive mini-strikker til oppvarming, glute-trening og mobilitet. 6 varianter med ulik motstand.",
       "price": "79–249 kr",
-      "image": "webshopmedia/7E5DCEB4-92C5-4958-9013-159E486927ED.PNG"
+      "image": "webshopmedia/0b142f0a-6392-4dac-9a76-fa304009fe12.png",
+      "durations": [
+        {
+          "label": "Gul - 1/5_Light",
+          "price": "30"
+        },
+        {
+          "label": "Grønn - 2/5_Light - Medium",
+          "price": "30"
+        },
+        {
+          "label": "Blå - 3/5_Medium",
+          "price": "30"
+        },
+        {
+          "label": "Rød - 4/5_Medium - Hard",
+          "price": "45"
+        },
+        {
+          "label": "Svart - 5/5_Hard",
+          "price": "45"
+        },
+        {
+          "label": "5-pakning. En av hver farge",
+          "price": "150"
+        }
+      ]
     },
     {
       "name": "Star Gear Speed Rope",
@@ -200,6 +219,13 @@
       "desc": "Lett og raskt hoppetau for kondisjonstrening, oppvarming og intervaller. Passer alle nivåer.",
       "price": "149 kr",
       "image": "webshopmedia/81DB1DB0-3407-4E99-8D0A-5F3CFD8D1FA8.PNG"
+    },
+    {
+      "name": "Smartshake Lite – 600 ml",
+      "category": "utstyr",
+      "desc": "Enkel og praktisk shaker perfekt til proteinshakes. Lekkasjesikker og tåler daglig bruk. Finnes i flere farger. ",
+      "price": "129 kr",
+      "image": "webshopmedia/ad0a1bb9-4cf9-4bc5-9694-1ab18c3ca73e.jpg"
     },
     {
       "name": "Star Nutrition Shaker 500 ml – White",
