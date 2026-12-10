@@ -121,32 +121,25 @@
       "image": "webshopmedia/070DB551-2F20-41BC-AD92-366882D1C7A5.PNG"
     },
     {
-      "name": "Iron Gym Wire Rope",
+      "name": "Iron Gym Elite Speed Rope",
       "category": "utstyr",
-      "desc": "Slitesterkt hoppetau med stålwire for effektiv kondisjonstrening. Perfekt til intervaller og oppvarming.",
-      "price": "159 kr",
-      "image": "webshopmedia/8097DB6E-37CB-486C-BDC2-1DFA97C21BFB.PNG"
-    },
-    {
-      "name": "Leather Lifting Straps",
-      "category": "utstyr",
-      "desc": "Lifting straps i slitesterkt lær for bedre grep i tunge øvelser. Perfekt til markløft, roing og pull-ups.",
-      "price": "249 kr",
-      "image": "webshopmedia/4D78F751-6500-4891-B4CE-3D8B03209975.PNG"
+      "desc": "Hoppetau til oppvarming, raske intervaller og fotarbeid.",
+      "price": "150 kr",
+      "image": "webshopmedia/e3844b6e-f0f8-4168-8bee-daf643eedf4f.jpg"
     },
     {
       "name": "OMPU Speedrope Pro",
       "category": "utstyr",
-      "desc": "Raskt og lett hoppetau for effektiv kondisjonstrening. Høy hastighet og jevn rotasjon.",
-      "price": "179 kr",
-      "image": "webshopmedia/6CD70FB3-7716-4241-A80C-CFE1070AE642.PNG"
+      "desc": "Justerbart hoppetau på 3 m til raske intervaller og dobbelthopp. ",
+      "price": "200 kr",
+      "image": "webshopmedia/5d454b67-a56e-4c7d-ab76-84940ca15f32.jpg"
     },
     {
-      "name": "Padded Lifting Straps – Black",
+      "name": "C.P. Sports løftestropper",
       "category": "utstyr",
-      "desc": "Polstrede lifting straps for bedre grep og komfort under tunge løft. Behagelig selv på tunge sett.",
-      "price": "229 kr",
-      "image": "webshopmedia/D700195B-1532-4C9D-A061-1BA6E8332136.PNG"
+      "desc": "Svarte løftestropper med neoprenpolstring. ",
+      "price": "200",
+      "image": "webshopmedia/651b8640-d2b5-427d-b3b2-f4b760bf92f5-2.jpg"
     },
     {
       "name": "SmartGrepp gripehylse",
@@ -156,11 +149,11 @@
       "image": "webshopmedia/A4CC1255-FC08-44F4-8CC1-112D63346DF1.PNG"
     },
     {
-      "name": "Smartshake Lite – 800 ml",
+      "name": "Smartshake Lite – 600 ml",
       "category": "utstyr",
-      "desc": "Enkel og praktisk shaker perfekt til proteinshakes. Lekkasjesikker og tåler daglig bruk.",
+      "desc": "Enkel og praktisk shaker perfekt til proteinshakes. Lekkasjesikker og tåler daglig bruk. Finnes i flere farger. ",
       "price": "129 kr",
-      "image": "webshopmedia/B073386A-7779-4254-B0FB-BA067518C775.PNG"
+      "image": "webshopmedia/ad0a1bb9-4cf9-4bc5-9694-1ab18c3ca73e.jpg"
     },
     {
       "name": "Star Gear Fitness Band",
