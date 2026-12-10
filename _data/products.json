@@ -1,29 +1,22 @@
 {
   "products": [
     {
-      "name": "Gavekort",
+      "name": "Gavekort til KBG Fitness Club",
       "category": "gavekort",
-      "desc": "Gi bort opplevelsen av KBG Fitness Club. Valgfritt beløp. Gyldig i 12 mnd fra utstedelse.",
-      "price": "Valgfritt beløp",
-      "image": "webshopmedia/gavekort.jpg"
-    },
-    {
-      "name": "Treningsmedlemskap gavekort",
-      "category": "gavekort",
-      "desc": "Gi bort et fullt treningsmedlemskap. Velg varighet. Gyldig i 12 mnd fra utstedelse.",
-      "image": "webshopmedia/C104A60F-FA85-4867-8450-13717858B98E.PNG",
+      "desc": "Gi bort trening på KBG Fitness Club. Velg et valgfritt beløp eller et treningsmedlemskap på 3, 6 eller 12 måneder. Gavekortet er gyldig i 12 måneder fra utstedelsesdatoen.",
+      "image": "webshopmedia/8887bfd5-0864-4bab-8f53-c26dd3dfbd20.png",
       "durations": [
         {
           "label": "3 mnd",
-          "price": "1 000 kr"
+          "price": "1 300 kr"
         },
         {
           "label": "6 mnd",
-          "price": "1 800 kr"
+          "price": "2300 kr"
         },
         {
-          "label": "9 mnd",
-          "price": "2 800 kr"
+          "label": "12 mnd",
+          "price": "4000 kr"
         }
       ]
     },
@@ -53,7 +46,7 @@
       "category": "kosttilskudd",
       "desc": "Øker styrke, eksplosivitet og muskelvekst. Praktisk kapsel, enkelt å bruke i hverdagen. 90 kapsler.",
       "price": "220 kr",
-      "image": "webshopmedia/f750c216-bce8-475d-a259-0bc50ae05753.png"
+      "image": "webshopmedia/76c75fe4-41b4-47ac-a303-687953f89f47.png"
     },
     {
       "name": "Star Nutrition Ultimate Collagen Powder 400 g",
