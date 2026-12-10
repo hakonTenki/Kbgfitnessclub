@@ -28,11 +28,18 @@
       ]
     },
     {
-      "name": "Isotonisk Sportsdrikk 500 ml – Blue Ice",
+      "name": "Protein Concentrate Star Nutrition Whey-80",
       "category": "kosttilskudd",
-      "desc": "Frisk isotonisk sportsdrikk med elektrolytter. Perfekt før, under og etter trening.",
-      "price": "40 kr",
-      "image": "webshopmedia/070DB551-2F20-41BC-AD92-366882D1C7A5.PNG"
+      "desc": "Proteinpulver av myseproteinkonsentrat. Bland med vann eller melk til en proteinshake. Vi har flere smaker, og utvalget varierer gjennom året.",
+      "price": "499 kr",
+      "image": "webshopmedia/665bc752-530b-4676-ad09-83176e410f35.png"
+    },
+    {
+      "name": "Whey-100 Myseprotein 1 kg",
+      "category": "kosttilskudd",
+      "desc": "Proteinpulver av myseproteinisolat med høyt proteininnhold og lite fett. Bland med vann eller melk til en proteinshake. Finnes i flere smaker, og utvalget varierer gjennom året.",
+      "price": "599 kr",
+      "image": "webshopmedia/715a7489-ae51-473c-931d-91e7b3228ec6.png"
     },
     {
       "name": "Kreatin Monohydrat 500 g",
@@ -42,53 +49,32 @@
       "image": "webshopmedia/SET609-2_Star_Nutrition_2_Creatine_Monohydrate_500g.webp"
     },
     {
-      "name": "Magtein Magnesium – Fokus & Søvn",
+      "name": "Ultimate Creatine – Styrke & Prestasjon",
       "category": "kosttilskudd",
-      "desc": "Avansert magnesium utviklet for å støtte hjernen. Bidrar til bedre søvnkvalitet, fokus og redusert stress.",
-      "price": "329 kr",
-      "image": "webshopmedia/c43a451e-fd89-4718-b5aa-980b2ef00685.jpg"
-    },
-    {
-      "name": "Protein Concentrate Star Nutrition Whey-80",
-      "category": "kosttilskudd",
-      "desc": "Nord-Europas mest solgte protein. 25-28 g protein per porsjon. Forbedrer muskelvekst og restitusjon.",
-      "price": "399 kr",
-      "image": "webshopmedia/665bc752-530b-4676-ad09-83176e410f35.png"
+      "desc": "Øker styrke, eksplosivitet og muskelvekst. Praktisk kapsel, enkelt å bruke i hverdagen. 90 kapsler.",
+      "price": "220 kr",
+      "image": "webshopmedia/f750c216-bce8-475d-a259-0bc50ae05753.png"
     },
     {
       "name": "Star Nutrition Ultimate Collagen Powder 400 g",
       "category": "kosttilskudd",
       "desc": "Høykvalitets kollagen for ledd, hud, hår og bindevev. Finnes i smakene Neutral og Lemonade.",
       "price": "220 kr",
-      "image": "webshopmedia/536BFF3D-4588-4121-B991-6F3F11792C33.PNG"
-    },
-    {
-      "name": "Star Nutrition Ultimate PWO 275 g",
-      "category": "kosttilskudd",
-      "desc": "Pre-workout med koffein for økt energi og fokus. Ca. 22 serveringer per boks.",
-      "price": "229 kr",
-      "image": "webshopmedia/D1F46C46-8244-4563-8E9D-7331652A2F8F.PNG"
-    },
-    {
-      "name": "Ultimate Ashwagandha – Star Nutrition",
-      "category": "kosttilskudd",
-      "desc": "Reduserer stress, forbedrer søvn og støtter restitusjon etter trening. 120 kapsler.",
-      "price": "199 kr",
-      "image": "webshopmedia/EBD37022-A22B-4DDA-932F-B42FD1952D27.PNG"
-    },
-    {
-      "name": "Ultimate Creatine – Styrke & Prestasjon",
-      "category": "kosttilskudd",
-      "desc": "Øker styrke, eksplosivitet og muskelvekst. Praktisk kapsel, enkelt å bruke i hverdagen. 90 kapsler.",
-      "price": "199 kr",
-      "image": "webshopmedia/8767AE0C-605B-44FC-82CD-83E6CD7F712E.PNG"
+      "image": "webshopmedia/4fc8a5b5-e1f3-4cc3-9193-ebff2dcc7d25.png"
     },
     {
       "name": "Ultimate Electrolytes – Star Nutrition",
       "category": "kosttilskudd",
       "desc": "Opprettholder væskebalansen og kan redusere kramper. Perfekt før, under og etter trening.",
-      "price": "199 kr",
-      "image": "webshopmedia/D6BD9377-6102-4B16-8DE4-D6C57F0E392A.PNG"
+      "price": "219 kr",
+      "image": "webshopmedia/0aa45a5e-057b-4faa-8d97-04e1cacfb542.png"
+    },
+    {
+      "name": "Star Nutrition Ultimate PWO 275 g",
+      "category": "kosttilskudd",
+      "desc": "Pre-workout med koffein for økt energi og fokus. Ca. 22 serveringer per boks. Finnes i flere smaker. Smaksutvalget kan variere. ",
+      "price": "229 kr",
+      "image": "webshopmedia/e8190233-2963-41e4-9def-a7e1eae2cb29.png"
     },
     {
       "name": "Ultimate Magnesium – Star Nutrition",
@@ -98,11 +84,25 @@
       "image": "webshopmedia/094CAA1B-33D3-4AE0-9EF3-D3530BDEA310.PNG"
     },
     {
-      "name": "Whey-100 Myseprotein 1 kg – Choklad",
+      "name": "Magtein Magnesium – Fokus & Søvn",
       "category": "kosttilskudd",
-      "desc": "100 % myseproteinisolat med svært høyt proteininnhold og lavt fett. Rask restitusjon og muskelvekst.",
-      "price": "499 kr",
-      "image": "webshopmedia/575R_star-nutrition_whey-100-chocolate.webp"
+      "desc": "Avansert magnesium utviklet for å støtte hjernen. Bidrar til bedre søvnkvalitet, fokus og redusert stress.",
+      "price": "329 kr",
+      "image": "webshopmedia/c43a451e-fd89-4718-b5aa-980b2ef00685.jpg"
+    },
+    {
+      "name": "Ultimate Ashwagandha – Star Nutrition",
+      "category": "kosttilskudd",
+      "desc": "Reduserer stress, forbedrer søvn og støtter restitusjon etter trening. 120 kapsler.",
+      "price": "199 kr",
+      "image": "webshopmedia/EBD37022-A22B-4DDA-932F-B42FD1952D27.PNG"
+    },
+    {
+      "name": "Isotonisk Sportsdrikk 500 ml – Blue Ice",
+      "category": "kosttilskudd",
+      "desc": "Frisk isotonisk sportsdrikk med elektrolytter. Perfekt før, under og etter trening.",
+      "price": "40 kr",
+      "image": "webshopmedia/070DB551-2F20-41BC-AD92-366882D1C7A5.PNG"
     },
     {
       "name": "KBG Fitness Club Hettejakke – Limited Drop",
@@ -114,18 +114,18 @@
       "image": "webshopmedia/DFA082D8-0859-4CD6-AAC9-A0DC88DD0397.PNG"
     },
     {
-      "name": "KBG Fitness Club Treningshåndkle",
-      "category": "merch",
-      "desc": "Mykt og praktisk håndkle med KBG-logo. Perfekt til treningsapparater og benker.",
-      "price": "80 kr",
-      "image": "webshopmedia/F513B941-E51A-42AF-B753-7FE569030C72.PNG"
-    },
-    {
       "name": "KBG Fitness Club T-skjorte – Original",
       "category": "merch",
       "desc": "Komfortabel trenings-T-skjorte med sporty snitt og lett materiale. KBG-logo på ryggen.",
       "price": "250 kr",
       "image": "webshopmedia/B643A5A4-1E07-481C-AF1F-C4350ECD61FA.PNG"
+    },
+    {
+      "name": "KBG Fitness Club Treningshåndkle",
+      "category": "merch",
+      "desc": "Mykt og praktisk håndkle med KBG-logo. Perfekt til treningsapparater og benker.",
+      "price": "80 kr",
+      "image": "webshopmedia/F513B941-E51A-42AF-B753-7FE569030C72.PNG"
     },
     {
       "name": "Iron Gym Wire Rope",
